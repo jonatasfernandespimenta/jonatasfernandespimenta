@@ -1,8 +1,5 @@
 <img src="header.png"/>
 
-#### About me:
-- ☀️ Fullstack developer at [Sol Copernico](https://www.solcopernico.com.br/)
-
 <br/>
 
 #### Techs I use:
