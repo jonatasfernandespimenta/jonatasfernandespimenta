@@ -1,6 +1,6 @@
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.webp"><img src="assets/hero-dark.webp" width="100%" alt="Jônatas Pimenta, São Paulo, Brazil. From the architecture to the last pixel. An axolotl with headphones and glasses programs at a computer."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.webp"><img src="assets/hero-dark.webp" width="100%" alt="Jônatas Pimenta, São Paulo, Brazil. From the first question to the last pixel. An axolotl with headphones and glasses programs at a computer."></picture>
 
-I'm Jônatas, a senior full-stack engineer and AI architect. I started at 12 with RPG Maker, and I still like to know what happens under the hood. I work at [Resilion](https://resilionenergia.com.br/), on a risk management platform for power transmission lines. On my own time I build and ship products, and the occasional game for a console from 2014.
+I'm Jônatas, a product engineer and AI architect. I talk to the people who use a product, work out what is worth building, and then build it. I started at 12 with RPG Maker, and I still like to know what happens under the hood. I work at [Resilion](https://resilionenergia.com.br/), on a risk management platform for power transmission lines. On my own time I build and ship products, and the occasional game for a console from 2014.
 
 <a href="https://pimentadev.com/en"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-site-light.png"><img src="assets/btn-site-dark.png" width="185" alt="pimentadev.com"></picture></a> <a href="https://www.linkedin.com/in/j%C3%B4natas-fernandes-pimenta-67069b199/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.png"><img src="assets/btn-linkedin-dark.png" width="121" alt="LinkedIn"></picture></a> <a href="https://medium.com/@jonatasfernandespimenta"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-medium-light.png"><img src="assets/btn-medium-dark.png" width="116" alt="Medium"></picture></a> <a href="mailto:jonatasfernandespimenta@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.png"><img src="assets/btn-email-dark.png" width="97" alt="Email"></picture></a>
 
@@ -31,7 +31,7 @@ The knowledge base your team and its AI tools read and write. Claude, ChatGPT, C
 <a href="https://pocketbooks.io/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/pocketbooks-light.png"><img src="assets/pocketbooks-dark.png" width="100%" alt="PocketBooks website, with the reading app on a phone"></picture></a>
 
 **[PocketBooks](https://pocketbooks.io/)**<br>
-A reading tracker and journal for iOS and Android, with streaks, a 3D library and a mascot that cheers you on.<br><br>A LangGraph agent searches Google Books to build your reading plan. Recommendations and the retrospective run in the background through SQS.<br><br><sub>NestJS · LangGraph · OpenAI · SQS · Stripe</sub>
+A reading app for iOS and Android that helps people build the habit. I talked to readers who gave up, then rebuilt the first days around one small reading.<br><br>From late September to late December 2026, people reading 3+ days a week grew **2.5x**, and first-day reading went from **18% to 30%**.<br><br><sub>NestJS · LangGraph · OpenAI · SQS · Stripe</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -90,12 +90,19 @@ Also on the bench: [Majora's Mask on the New 3DS](https://github.com/jonatasfern
 
 | | |
 |---|---|
-| **Resilion**, now | The platform tells operators which transmission tower needs attention first, from weather, sensors, satellite data and maintenance history. I work across it: backend, dashboard, AI copilot and IoT gateway. It was incubated at Koru, in Canada, and in 2026 an all-Brazilian team took over. |
+| **Resilion**, now | The platform tells operators which transmission tower needs attention first, from weather, sensors, satellite data and maintenance history. I work across it: backend, dashboard, AI copilot and IoT gateway. I also set up its product analytics and help run customer discovery, with conversations instead of forms. It was incubated at Koru, in Canada, and in 2026 an all-Brazilian team took over. |
 | **Messaging for insurers** | A visual workflow builder with branches, pull requests and approvals, like Git. We brought 20+ microservices together into one NestJS monolith. It handles **40M+ messages a month**. |
 | **Document processing** | At Zurich Santander, parallel pipelines took a projected 12-month job down to **2 months**. |
 | **Solar energy** | An integration hub between sales and SAP at SOL Copérnico: **60% less manual work** in the first phase, and a 20% smaller AWS bill. |
 
-## How I work
+## How I decide what to build
+
+- **I talk to the people who stopped.** Someone who gave up can teach me more than someone who stayed. I stay close to their own words, because one word can change the question.
+- **I measure behavior.** In PocketBooks, the number that matters is how many people read on 3 or more days a week. Installs only tell me an ad worked.
+- **I size each bet by its evidence.** Enough proof for the next step is still far from a validated business.
+- **I change my mind.** A new default plan brought more monthly trials and fewer annual ones, with about the same total. I put the old one back.
+
+## How I build it
 
 - **Boring beats clever.** A well-structured monolith beats a badly designed set of microservices.
 - **Not everything needs an LLM.** I wrote [a guide on when not to use one](https://medium.com/@jonatasfernandespimenta/pare-de-colocar-llm-em-tudo-fde225a6b0b2) (in Portuguese).
