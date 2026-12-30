@@ -98,7 +98,8 @@ Also on the bench: [Majora's Mask on the New 3DS](https://github.com/jonatasfern
 ## How I work
 
 - **Boring beats clever.** A well-structured monolith beats a badly designed set of microservices.
-- **Not everything needs an LLM.** I wrote [a guide on when not to use one](https://medium.com/@jonatasfernandespimenta) (in Portuguese).
+- **Not everything needs an LLM.** I wrote [a guide on when not to use one](https://medium.com/@jonatasfernandespimenta/pare-de-colocar-llm-em-tudo-fde225a6b0b2) (in Portuguese).
+- **With agents, I write less code and read more plans.** [My workflow with Claude Code](https://medium.com/@jonatasfernandespimenta/meu-workflow-com-claude-code-engenharia-de-software-com-agentes-de-ia-190485e00378), from messy draft to merge (in Portuguese).
 - **Product and architecture are one conversation.** The best design depends on who uses it and what it costs to change.
 
 **Most days:** TypeScript, NestJS, Next.js, React Native, PostgreSQL, AWS, Python, LangGraph. **For fun:** C and C++.
